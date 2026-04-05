@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quantum Signal Casino</title>
+    <meta
+      name="description"
+      content="A neon crypto degen dashboard that turns wallet activity into a casino-style signal feed."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Wallet telemetry / risk theatre / AI commentary</p>
+          <h1>Quantum Signal Casino</h1>
+          <p class="lede">
+            A static neon dashboard that reframes wallet activity as a high-stakes signal feed with
+            live-style risk commentary.
+          </p>
+        </div>
+        <div class="status-card">
+          <div class="status-label">Feed state</div>
+          <div class="status-value" id="feedState">ACTIVE</div>
+          <div class="status-meta">Synthetic market pulse locked to casino mode</div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel tall">
+          <div class="panel-head">
+            <h2>Signal feed</h2>
+            <span class="chip live">LIVE</span>
+          </div>
+          <div id="signalFeed" class="feed"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Vault roulette</h2>
+            <span class="chip">RISK</span>
+          </div>
+          <div class="metric-row">
+            <span>Whale inflow</span>
+            <strong id="whaleInflow">84%</strong>
+          </div>
+          <div class="bar"><span id="whaleBar"></span></div>
+          <div class="metric-row">
+            <span>Conviction heat</span>
+            <strong id="convictionHeat">71%</strong>
+          </div>
+          <div class="bar"><span id="convictionBar"></span></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>AI dealer note</h2>
+            <span class="chip ai">AI</span>
+          </div>
+          <p id="dealerNote" class="dealer-note"></p>
+        </article>
+
+        <article class="panel stats">
+          <div class="panel-head">
+            <h2>Session stats</h2>
+            <span class="chip">24H</span>
+          </div>
+          <div class="stat-grid">
+            <div>
+              <span class="stat-label">Trades tracked</span>
+              <strong id="tradesTracked">128</strong>
+            </div>
+            <div>
+              <span class="stat-label">Profitable wallets</span>
+              <strong id="profitableWallets">37</strong>
+            </div>
+            <div>
+              <span class="stat-label">Rug alerts</span>
+              <strong id="rugAlerts">9</strong>
+            </div>
+            <div>
+              <span class="stat-label">Noise index</span>
+              <strong id="noiseIndex">93</strong>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
